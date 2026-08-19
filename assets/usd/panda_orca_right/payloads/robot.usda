@@ -1,0 +1,357 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "tn__pandanohand_mB"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpjdlsu80n/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_9m8qjqse/usdex_panda_orca_right/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_9m8qjqse/temp_panda_orca_right/panda_orca_right.usd
+
+
+Generated from Composed Stage of root layer /home/jykd/orcahand_isaaclab_project/assets/usd/panda_orca_right/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "tn__pandanohand_mB" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    custom rel isaac:physics:robotJoints
+    custom rel isaac:physics:robotLinks
+
+    over "Geometry"
+    {
+        over "link0" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            over "link1" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+                over "joint1" (
+                    prepend apiSchemas = ["IsaacJointAPI"]
+                )
+                {
+                }
+
+                over "link2" (
+                    prepend apiSchemas = ["IsaacLinkAPI"]
+                )
+                {
+                    over "joint2" (
+                        prepend apiSchemas = ["IsaacJointAPI"]
+                    )
+                    {
+                    }
+
+                    over "link3" (
+                        prepend apiSchemas = ["IsaacLinkAPI"]
+                    )
+                    {
+                        over "joint3" (
+                            prepend apiSchemas = ["IsaacJointAPI"]
+                        )
+                        {
+                        }
+
+                        over "link4" (
+                            prepend apiSchemas = ["IsaacLinkAPI"]
+                        )
+                        {
+                            over "joint4" (
+                                prepend apiSchemas = ["IsaacJointAPI"]
+                            )
+                            {
+                            }
+
+                            over "link5" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                                over "joint5" (
+                                    prepend apiSchemas = ["IsaacJointAPI"]
+                                )
+                                {
+                                }
+
+                                over "link6" (
+                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                )
+                                {
+                                    over "joint6" (
+                                        prepend apiSchemas = ["IsaacJointAPI"]
+                                    )
+                                    {
+                                    }
+
+                                    over "link7" (
+                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                    )
+                                    {
+                                        over "joint7" (
+                                            prepend apiSchemas = ["IsaacJointAPI"]
+                                        )
+                                        {
+                                        }
+
+                                        over "attachment" (
+                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                        )
+                                        {
+                                            over "PhysicsFixedJoint" (
+                                                prepend apiSchemas = ["IsaacJointAPI"]
+                                            )
+                                            {
+                                            }
+
+                                            over "orca_mount" (
+                                                prepend apiSchemas = ["IsaacLinkAPI"]
+                                            )
+                                            {
+                                                over "PhysicsFixedJoint" (
+                                                    prepend apiSchemas = ["IsaacJointAPI"]
+                                                )
+                                                {
+                                                }
+
+                                                over "right_tower" (
+                                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                                )
+                                                {
+                                                    over "PhysicsFixedJoint" (
+                                                        prepend apiSchemas = ["IsaacJointAPI"]
+                                                    )
+                                                    {
+                                                    }
+
+                                                    over "tn__right_ForeArmStructureModel_e18f2368_ir0" (
+                                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                                    )
+                                                    {
+                                                        over "PhysicsFixedJoint" (
+                                                            prepend apiSchemas = ["IsaacJointAPI"]
+                                                        )
+                                                        {
+                                                        }
+
+                                                        over "tn__right_TopTowerModel_4a80d30e_mf0" (
+                                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                                        )
+                                                        {
+                                                            over "PhysicsFixedJoint" (
+                                                                prepend apiSchemas = ["IsaacJointAPI"]
+                                                            )
+                                                            {
+                                                            }
+
+                                                            over "tn__right_RCarpals_8d1f1041_XY0" (
+                                                                prepend apiSchemas = ["IsaacLinkAPI"]
+                                                            )
+                                                            {
+                                                                over "right_wrist" (
+                                                                    prepend apiSchemas = ["IsaacJointAPI"]
+                                                                )
+                                                                {
+                                                                }
+
+                                                                over "tn__right_TTPR_1c2b802d_dSA" (
+                                                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                )
+                                                                {
+                                                                    over "tn__right_tcmc_bF" (
+                                                                        prepend apiSchemas = ["IsaacJointAPI"]
+                                                                    )
+                                                                    {
+                                                                    }
+
+                                                                    over "tn__right_RTAP_a9723101_dS9" (
+                                                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                    )
+                                                                    {
+                                                                        over "tn__right_tabd_bF" (
+                                                                            prepend apiSchemas = ["IsaacJointAPI"]
+                                                                        )
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_TPP_68395e98_uQ" (
+                                                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                        )
+                                                                        {
+                                                                            over "tn__right_tmcp_bF" (
+                                                                                prepend apiSchemas = ["IsaacJointAPI"]
+                                                                            )
+                                                                            {
+                                                                            }
+
+                                                                            over "tn__right_TDP_b7429e50_uQ" (
+                                                                                prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                            )
+                                                                            {
+                                                                                over "tn__right_tpip_bF" (
+                                                                                    prepend apiSchemas = ["IsaacJointAPI"]
+                                                                                )
+                                                                                {
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_IAPR_d95d02d1_dSA" (
+                                                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                )
+                                                                {
+                                                                    over "tn__right_iabd_bF" (
+                                                                        prepend apiSchemas = ["IsaacJointAPI"]
+                                                                    )
+                                                                    {
+                                                                    }
+
+                                                                    over "tn__right_IPP_bacbd481_uQ" (
+                                                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                    )
+                                                                    {
+                                                                        over "tn__right_imcp_bF" (
+                                                                            prepend apiSchemas = ["IsaacJointAPI"]
+                                                                        )
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_IFingerTipAssembly_ec49c16c_nm0" (
+                                                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                        )
+                                                                        {
+                                                                            over "tn__right_ipip_bF" (
+                                                                                prepend apiSchemas = ["IsaacJointAPI"]
+                                                                            )
+                                                                            {
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_MAP_e04a96f2_uQ" (
+                                                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                )
+                                                                {
+                                                                    over "tn__right_mabd_bF" (
+                                                                        prepend apiSchemas = ["IsaacJointAPI"]
+                                                                    )
+                                                                    {
+                                                                    }
+
+                                                                    over "tn__right_MPP_08efa608_uQ" (
+                                                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                    )
+                                                                    {
+                                                                        over "tn__right_mmcp_bF" (
+                                                                            prepend apiSchemas = ["IsaacJointAPI"]
+                                                                        )
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_MFingerTipAssembly_34afb748_nm0" (
+                                                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                        )
+                                                                        {
+                                                                            over "tn__right_mpip_bF" (
+                                                                                prepend apiSchemas = ["IsaacJointAPI"]
+                                                                            )
+                                                                            {
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_MAP_6ec59111_uQ" (
+                                                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                )
+                                                                {
+                                                                    over "tn__right_rabd_bF" (
+                                                                        prepend apiSchemas = ["IsaacJointAPI"]
+                                                                    )
+                                                                    {
+                                                                    }
+
+                                                                    over "tn__right_MPP_8660a1eb_uQ" (
+                                                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                    )
+                                                                    {
+                                                                        over "tn__right_rmcp_bF" (
+                                                                            prepend apiSchemas = ["IsaacJointAPI"]
+                                                                        )
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_MFingerTipAssembly_424a8e75_nm0" (
+                                                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                        )
+                                                                        {
+                                                                            over "tn__right_rpip_bF" (
+                                                                                prepend apiSchemas = ["IsaacJointAPI"]
+                                                                            )
+                                                                            {
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_PAP_f5e42b61_uQ" (
+                                                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                )
+                                                                {
+                                                                    over "tn__right_pabd_bF" (
+                                                                        prepend apiSchemas = ["IsaacJointAPI"]
+                                                                    )
+                                                                    {
+                                                                    }
+
+                                                                    over "tn__right_PPP_1d411b9b_uQ" (
+                                                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                    )
+                                                                    {
+                                                                        over "tn__right_pmcp_bF" (
+                                                                            prepend apiSchemas = ["IsaacJointAPI"]
+                                                                        )
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_PFingerTipAssembly_cd219176_nm0" (
+                                                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                                                        )
+                                                                        {
+                                                                            over "tn__right_ppip_bF" (
+                                                                                prepend apiSchemas = ["IsaacJointAPI"]
+                                                                            )
+                                                                            {
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

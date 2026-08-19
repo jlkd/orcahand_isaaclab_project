@@ -1,0 +1,1153 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "tn__pandanohand_mB"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpjdlsu80n/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_9m8qjqse/usdex_panda_orca_right/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_9m8qjqse/temp_panda_orca_right/panda_orca_right.usd
+
+
+Generated from Composed Stage of root layer /home/jykd/orcahand_isaaclab_project/assets/usd/panda_orca_right/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "tn__pandanohand_mB"
+{
+    over "Geometry"
+    {
+        over "link0"
+        {
+            over "link1"
+            {
+                over "link2"
+                {
+                    over "link3"
+                    {
+                        over "link4"
+                        {
+                            over "link5"
+                            {
+                                over "link6"
+                                {
+                                    over "link7"
+                                    {
+                                        over "attachment"
+                                        {
+                                            over "attachment_site" (
+                                                prepend apiSchemas = ["MjcSiteAPI"]
+                                            )
+                                            {
+                                                uniform int mjc:group = 4
+                                            }
+
+                                            over "orca_mount"
+                                            {
+                                                over "orca_grasp_site" (
+                                                    prepend apiSchemas = ["MjcSiteAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 4
+                                                }
+
+                                                over "right_tower"
+                                                {
+                                                    over "tn__right_ForeArmStructureModel_e18f2368_ir0"
+                                                    {
+                                                        over "tn__right_TopTowerModel_4a80d30e_mf0"
+                                                        {
+                                                            over "tn__right_RCarpals_8d1f1041_XY0"
+                                                            {
+                                                                over "tn__right_TTPR_1c2b802d_dSA"
+                                                                {
+                                                                    over "tn__right_RTAP_a9723101_dS9"
+                                                                    {
+                                                                        over "tn__right_TPP_68395e98_uQ"
+                                                                        {
+                                                                            over "tn__right_TDP_b7429e50_uQ"
+                                                                            {
+                                                                                over "tn__right_tpip_bF" (
+                                                                                    delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                                    prepend apiSchemas = ["MjcJointAPI"]
+                                                                                )
+                                                                                {
+                                                                                    uniform double mjc:armature = 0.1
+                                                                                    uniform double mjc:damping = 1
+                                                                                    uniform double mjc:frictionloss = 0.001
+                                                                                    uniform double mjc:margin = 0.01
+                                                                                }
+
+                                                                                over "tn__right_TDP_Skin_VL"
+                                                                                {
+                                                                                }
+
+                                                                                over "tn__right_TDP_TDP_mJC"
+                                                                                {
+                                                                                }
+                                                                            }
+
+                                                                            over "tn__right_tmcp_bF" (
+                                                                                delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                                prepend apiSchemas = ["MjcJointAPI"]
+                                                                            )
+                                                                            {
+                                                                                uniform double mjc:armature = 0.1
+                                                                                uniform double mjc:damping = 1
+                                                                                uniform double mjc:frictionloss = 0.001
+                                                                                uniform double mjc:margin = 0.01
+                                                                            }
+
+                                                                            over "tn__right_TPP_Skin_VL"
+                                                                            {
+                                                                            }
+
+                                                                            over "tn__right_TPP_PP_YI"
+                                                                            {
+                                                                            }
+                                                                        }
+
+                                                                        over "tn__right_tabd_bF" (
+                                                                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            prepend apiSchemas = ["MjcJointAPI"]
+                                                                        )
+                                                                        {
+                                                                            uniform double mjc:armature = 0.1
+                                                                            uniform double mjc:damping = 1
+                                                                            uniform double mjc:frictionloss = 0.001
+                                                                            uniform double mjc:margin = 0.01
+                                                                        }
+
+                                                                        over "tn__right_RTAP_bF9"
+                                                                        {
+                                                                        }
+                                                                    }
+
+                                                                    over "tn__right_tcmc_bF" (
+                                                                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        prepend apiSchemas = ["MjcJointAPI"]
+                                                                    )
+                                                                    {
+                                                                        uniform double mjc:armature = 0.1
+                                                                        uniform double mjc:damping = 1
+                                                                        uniform double mjc:frictionloss = 0.001
+                                                                        uniform double mjc:margin = 0.01
+                                                                    }
+
+                                                                    over "tn__right_TTPR_bFA"
+                                                                    {
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_IAPR_d95d02d1_dSA"
+                                                                {
+                                                                    over "tn__right_IPP_bacbd481_uQ"
+                                                                    {
+                                                                        over "tn__right_IFingerTipAssembly_ec49c16c_nm0"
+                                                                        {
+                                                                            over "tn__right_ipip_bF" (
+                                                                                delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                                prepend apiSchemas = ["MjcJointAPI"]
+                                                                            )
+                                                                            {
+                                                                                uniform double mjc:armature = 0.1
+                                                                                uniform double mjc:damping = 1
+                                                                                uniform double mjc:frictionloss = 0.001
+                                                                                uniform double mjc:margin = 0.01
+                                                                            }
+
+                                                                            over "tn__right_IIP_IP_YI"
+                                                                            {
+                                                                            }
+
+                                                                            over "tn__right_IFingerTipAssembly_IDPSkin_Zl0RU"
+                                                                            {
+                                                                            }
+                                                                        }
+
+                                                                        over "tn__right_imcp_bF" (
+                                                                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            prepend apiSchemas = ["MjcJointAPI"]
+                                                                        )
+                                                                        {
+                                                                            uniform double mjc:armature = 0.1
+                                                                            uniform double mjc:damping = 1
+                                                                            uniform double mjc:frictionloss = 0.001
+                                                                            uniform double mjc:margin = 0.01
+                                                                        }
+
+                                                                        over "tn__right_IPP_Skin_VL"
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_IPP_PP_YI"
+                                                                        {
+                                                                        }
+                                                                    }
+
+                                                                    over "tn__right_iabd_bF" (
+                                                                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        prepend apiSchemas = ["MjcJointAPI"]
+                                                                    )
+                                                                    {
+                                                                        uniform double mjc:armature = 0.1
+                                                                        uniform double mjc:damping = 1
+                                                                        uniform double mjc:frictionloss = 0.001
+                                                                        uniform double mjc:margin = 0.01
+                                                                    }
+
+                                                                    over "tn__right_IAPR_bFA"
+                                                                    {
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_MAP_e04a96f2_uQ"
+                                                                {
+                                                                    over "tn__right_MPP_08efa608_uQ"
+                                                                    {
+                                                                        over "tn__right_MFingerTipAssembly_34afb748_nm0"
+                                                                        {
+                                                                            over "tn__right_mpip_bF" (
+                                                                                delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                                prepend apiSchemas = ["MjcJointAPI"]
+                                                                            )
+                                                                            {
+                                                                                uniform double mjc:armature = 0.1
+                                                                                uniform double mjc:damping = 1
+                                                                                uniform double mjc:frictionloss = 0.001
+                                                                                uniform double mjc:margin = 0.01
+                                                                            }
+
+                                                                            over "tn__right_MFingerTipAssembly_MDPSkin_Zl0RU"
+                                                                            {
+                                                                            }
+
+                                                                            over "tn__right_MIP_IP_YI"
+                                                                            {
+                                                                            }
+                                                                        }
+
+                                                                        over "tn__right_mmcp_bF" (
+                                                                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            prepend apiSchemas = ["MjcJointAPI"]
+                                                                        )
+                                                                        {
+                                                                            uniform double mjc:armature = 0.1
+                                                                            uniform double mjc:damping = 1
+                                                                            uniform double mjc:frictionloss = 0.001
+                                                                            uniform double mjc:margin = 0.01
+                                                                        }
+
+                                                                        over "tn__right_MPP_Skin_VL"
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_MPP_PP_YI"
+                                                                        {
+                                                                        }
+                                                                    }
+
+                                                                    over "tn__right_mabd_bF" (
+                                                                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        prepend apiSchemas = ["MjcJointAPI"]
+                                                                    )
+                                                                    {
+                                                                        uniform double mjc:armature = 0.1
+                                                                        uniform double mjc:damping = 1
+                                                                        uniform double mjc:frictionloss = 0.001
+                                                                        uniform double mjc:margin = 0.01
+                                                                    }
+
+                                                                    over "tn__right_MAP_sD"
+                                                                    {
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_MAP_6ec59111_uQ"
+                                                                {
+                                                                    over "tn__right_MPP_8660a1eb_uQ"
+                                                                    {
+                                                                        over "tn__right_MFingerTipAssembly_424a8e75_nm0"
+                                                                        {
+                                                                            over "tn__right_rpip_bF" (
+                                                                                delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                                prepend apiSchemas = ["MjcJointAPI"]
+                                                                            )
+                                                                            {
+                                                                                uniform double mjc:armature = 0.1
+                                                                                uniform double mjc:damping = 1
+                                                                                uniform double mjc:frictionloss = 0.001
+                                                                                uniform double mjc:margin = 0.01
+                                                                            }
+
+                                                                            over "tn__right_MFingerTipAssembly_MDPSkin_Zl0RU"
+                                                                            {
+                                                                            }
+
+                                                                            over "tn__right_MIP_IP_YI"
+                                                                            {
+                                                                            }
+                                                                        }
+
+                                                                        over "tn__right_rmcp_bF" (
+                                                                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            prepend apiSchemas = ["MjcJointAPI"]
+                                                                        )
+                                                                        {
+                                                                            uniform double mjc:armature = 0.1
+                                                                            uniform double mjc:damping = 1
+                                                                            uniform double mjc:frictionloss = 0.001
+                                                                            uniform double mjc:margin = 0.01
+                                                                        }
+
+                                                                        over "tn__right_MPP_Skin_VL"
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_MPP_PP_YI"
+                                                                        {
+                                                                        }
+                                                                    }
+
+                                                                    over "tn__right_rabd_bF" (
+                                                                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        prepend apiSchemas = ["MjcJointAPI"]
+                                                                    )
+                                                                    {
+                                                                        uniform double mjc:armature = 0.1
+                                                                        uniform double mjc:damping = 1
+                                                                        uniform double mjc:frictionloss = 0.001
+                                                                        uniform double mjc:margin = 0.01
+                                                                    }
+
+                                                                    over "tn__right_MAP_sD"
+                                                                    {
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_PAP_f5e42b61_uQ"
+                                                                {
+                                                                    over "tn__right_PPP_1d411b9b_uQ"
+                                                                    {
+                                                                        over "tn__right_PFingerTipAssembly_cd219176_nm0"
+                                                                        {
+                                                                            over "tn__right_ppip_bF" (
+                                                                                delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                                prepend apiSchemas = ["MjcJointAPI"]
+                                                                            )
+                                                                            {
+                                                                                uniform double mjc:armature = 0.1
+                                                                                uniform double mjc:damping = 1
+                                                                                uniform double mjc:frictionloss = 0.001
+                                                                                uniform double mjc:margin = 0.01
+                                                                            }
+
+                                                                            over "tn__right_PIP_IP_YI"
+                                                                            {
+                                                                            }
+
+                                                                            over "tn__right_PFingerTipAssembly_PDPSkin_Zl0RU"
+                                                                            {
+                                                                            }
+                                                                        }
+
+                                                                        over "tn__right_pmcp_bF" (
+                                                                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            prepend apiSchemas = ["MjcJointAPI"]
+                                                                        )
+                                                                        {
+                                                                            uniform double mjc:armature = 0.1
+                                                                            uniform double mjc:damping = 1
+                                                                            uniform double mjc:frictionloss = 0.001
+                                                                            uniform double mjc:margin = 0.01
+                                                                        }
+
+                                                                        over "tn__right_PPP_Skin_VL"
+                                                                        {
+                                                                        }
+
+                                                                        over "tn__right_PPP_PP_YI"
+                                                                        {
+                                                                        }
+                                                                    }
+
+                                                                    over "tn__right_pabd_bF" (
+                                                                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        prepend apiSchemas = ["MjcJointAPI"]
+                                                                    )
+                                                                    {
+                                                                        uniform double mjc:armature = 0.1
+                                                                        uniform double mjc:damping = 1
+                                                                        uniform double mjc:frictionloss = 0.001
+                                                                        uniform double mjc:margin = 0.01
+                                                                    }
+
+                                                                    over "tn__right_PAP_sD"
+                                                                    {
+                                                                    }
+                                                                }
+
+                                                                over "right_wrist" (
+                                                                    delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                    prepend apiSchemas = ["MjcJointAPI"]
+                                                                )
+                                                                {
+                                                                    uniform double mjc:armature = 0.1
+                                                                    uniform double mjc:damping = 1
+                                                                    uniform double mjc:frictionloss = 0.001
+                                                                    uniform double mjc:margin = 0.01
+                                                                }
+
+                                                                over "tn__right_RCarpals_VL"
+                                                                {
+                                                                }
+                                                            }
+
+                                                            over "PhysicsFixedJoint"
+                                                            {
+                                                            }
+
+                                                            over "tn__right_TopTowerModel_kS"
+                                                            {
+                                                            }
+                                                        }
+
+                                                        over "PhysicsFixedJoint"
+                                                        {
+                                                        }
+
+                                                        over "tn__right_ForeArmStructureModel_Logo_ol0"
+                                                        {
+                                                        }
+
+                                                        over "tn__right_ForeArmStructureModel_ge0"
+                                                        {
+                                                        }
+                                                    }
+
+                                                    over "PhysicsFixedJoint"
+                                                    {
+                                                    }
+                                                }
+
+                                                over "PhysicsFixedJoint"
+                                                {
+                                                }
+                                            }
+
+                                            over "PhysicsFixedJoint"
+                                            {
+                                            }
+                                        }
+
+                                        over "joint7" (
+                                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                            prepend apiSchemas = ["MjcJointAPI"]
+                                        )
+                                        {
+                                            uniform double mjc:armature = 0.1
+                                            uniform double mjc:damping = 1
+                                            uniform double mjc:frictionloss = 0.001
+                                            uniform double mjc:margin = 0.01
+                                        }
+
+                                        over "link7_0"
+                                        {
+                                        }
+
+                                        over "link7_1"
+                                        {
+                                        }
+
+                                        over "link7_2"
+                                        {
+                                        }
+
+                                        over "link7_3"
+                                        {
+                                        }
+
+                                        over "link7_4"
+                                        {
+                                        }
+
+                                        over "link7_5"
+                                        {
+                                        }
+
+                                        over "link7_6"
+                                        {
+                                        }
+
+                                        over "link7_7"
+                                        {
+                                        }
+
+                                        over "link7_c"
+                                        {
+                                        }
+                                    }
+
+                                    over "joint6" (
+                                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                        prepend apiSchemas = ["MjcJointAPI"]
+                                    )
+                                    {
+                                        uniform double mjc:armature = 0.1
+                                        uniform double mjc:damping = 1
+                                        uniform double mjc:frictionloss = 0.001
+                                        uniform double mjc:margin = 0.01
+                                    }
+
+                                    over "link6_0"
+                                    {
+                                    }
+
+                                    over "link6_1"
+                                    {
+                                    }
+
+                                    over "link6_2"
+                                    {
+                                    }
+
+                                    over "link6_3"
+                                    {
+                                    }
+
+                                    over "link6_4"
+                                    {
+                                    }
+
+                                    over "link6_5"
+                                    {
+                                    }
+
+                                    over "link6_6"
+                                    {
+                                    }
+
+                                    over "link6_7"
+                                    {
+                                    }
+
+                                    over "link6_8"
+                                    {
+                                    }
+
+                                    over "link6_9"
+                                    {
+                                    }
+
+                                    over "link6_10"
+                                    {
+                                    }
+
+                                    over "link6_11"
+                                    {
+                                    }
+
+                                    over "link6_12"
+                                    {
+                                    }
+
+                                    over "link6_13"
+                                    {
+                                    }
+
+                                    over "link6_14"
+                                    {
+                                    }
+
+                                    over "link6_15"
+                                    {
+                                    }
+
+                                    over "link6_16"
+                                    {
+                                    }
+
+                                    over "link6_c"
+                                    {
+                                    }
+                                }
+
+                                over "joint5" (
+                                    delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                    prepend apiSchemas = ["MjcJointAPI"]
+                                )
+                                {
+                                    uniform double mjc:armature = 0.1
+                                    uniform double mjc:damping = 1
+                                    uniform double mjc:frictionloss = 0.001
+                                    uniform double mjc:margin = 0.01
+                                }
+
+                                over "link5_0"
+                                {
+                                }
+
+                                over "link5_1"
+                                {
+                                }
+
+                                over "link5_2"
+                                {
+                                }
+
+                                over "link5_c0"
+                                {
+                                }
+
+                                over "link5_c1"
+                                {
+                                }
+
+                                over "link5_c2"
+                                {
+                                }
+                            }
+
+                            over "joint4" (
+                                delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                prepend apiSchemas = ["MjcJointAPI"]
+                            )
+                            {
+                                uniform double mjc:armature = 0.1
+                                uniform double mjc:damping = 1
+                                uniform double mjc:frictionloss = 0.001
+                                uniform double mjc:margin = 0.01
+                            }
+
+                            over "link4_0"
+                            {
+                            }
+
+                            over "link4_1"
+                            {
+                            }
+
+                            over "link4_2"
+                            {
+                            }
+
+                            over "link4_3"
+                            {
+                            }
+
+                            over "link4_c"
+                            {
+                            }
+                        }
+
+                        over "joint3" (
+                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                            prepend apiSchemas = ["MjcJointAPI"]
+                        )
+                        {
+                            uniform double mjc:armature = 0.1
+                            uniform double mjc:damping = 1
+                            uniform double mjc:frictionloss = 0.001
+                            uniform double mjc:margin = 0.01
+                        }
+
+                        over "link3_0"
+                        {
+                        }
+
+                        over "link3_1"
+                        {
+                        }
+
+                        over "link3_2"
+                        {
+                        }
+
+                        over "link3_3"
+                        {
+                        }
+
+                        over "link3_c"
+                        {
+                        }
+                    }
+
+                    over "joint2" (
+                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                        prepend apiSchemas = ["MjcJointAPI"]
+                    )
+                    {
+                        uniform double mjc:armature = 0.1
+                        uniform double mjc:damping = 1
+                        uniform double mjc:frictionloss = 0.001
+                        uniform double mjc:margin = 0.01
+                    }
+
+                    over "link2"
+                    {
+                    }
+
+                    over "link2_c"
+                    {
+                    }
+                }
+
+                over "joint1" (
+                    delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                    prepend apiSchemas = ["MjcJointAPI"]
+                )
+                {
+                    uniform double mjc:armature = 0.1
+                    uniform double mjc:damping = 1
+                    uniform double mjc:frictionloss = 0.001
+                    uniform double mjc:margin = 0.01
+                }
+
+                over "link1"
+                {
+                }
+
+                over "link1_c"
+                {
+                }
+            }
+
+            over "link0_0"
+            {
+            }
+
+            over "link0_1"
+            {
+            }
+
+            over "link0_2"
+            {
+            }
+
+            over "link0_3"
+            {
+            }
+
+            over "link0_4"
+            {
+            }
+
+            over "link0_5"
+            {
+            }
+
+            over "link0_7"
+            {
+            }
+
+            over "link0_8"
+            {
+            }
+
+            over "link0_9"
+            {
+            }
+
+            over "link0_10"
+            {
+            }
+
+            over "link0_11"
+            {
+            }
+
+            over "link0_c"
+            {
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "PhysicsMaterial" (
+            prepend apiSchemas = ["MjcMaterialAPI"]
+        )
+        {
+            uniform double mjc:rollingfriction = 0.001
+        }
+
+        def MjcActuator "actuator1"
+        {
+            uniform double[] mjc:biasPrm = [0, -4500, -450, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 87
+            uniform double mjc:forceRange:min = -87
+            uniform double[] mjc:gainPrm = [4500, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/joint1>
+        }
+
+        def MjcActuator "actuator2"
+        {
+            uniform double[] mjc:biasPrm = [0, -4500, -450, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.7628
+            uniform double mjc:ctrlRange:min = -1.7628
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 87
+            uniform double mjc:forceRange:min = -87
+            uniform double[] mjc:gainPrm = [4500, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/joint2>
+        }
+
+        def MjcActuator "actuator3"
+        {
+            uniform double[] mjc:biasPrm = [0, -3500, -350, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 87
+            uniform double mjc:forceRange:min = -87
+            uniform double[] mjc:gainPrm = [3500, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/joint3>
+        }
+
+        def MjcActuator "actuator4"
+        {
+            uniform double[] mjc:biasPrm = [0, -3500, -350, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = -0.0698
+            uniform double mjc:ctrlRange:min = -3.0718
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 87
+            uniform double mjc:forceRange:min = -87
+            uniform double[] mjc:gainPrm = [3500, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/joint4>
+        }
+
+        def MjcActuator "actuator5"
+        {
+            uniform double[] mjc:biasPrm = [0, -2000, -200, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 12
+            uniform double mjc:forceRange:min = -12
+            uniform double[] mjc:gainPrm = [2000, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/joint5>
+        }
+
+        def MjcActuator "actuator6"
+        {
+            uniform double[] mjc:biasPrm = [0, -2000, -200, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 3.7525
+            uniform double mjc:ctrlRange:min = -0.0175
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 12
+            uniform double mjc:forceRange:min = -12
+            uniform double[] mjc:gainPrm = [2000, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/joint6>
+        }
+
+        def MjcActuator "actuator7"
+        {
+            uniform double[] mjc:biasPrm = [0, -2000, -200, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 12
+            uniform double mjc:forceRange:min = -12
+            uniform double[] mjc:gainPrm = [2000, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/joint7>
+        }
+
+        def MjcActuator "right_wrist_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 0.610865
+            uniform double mjc:ctrlRange:min = -1.13446
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/right_wrist>
+        }
+
+        def MjcActuator "tn__right_pabd_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 0.523599
+            uniform double mjc:ctrlRange:min = -0.523599
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_pabd_bF>
+        }
+
+        def MjcActuator "tn__right_pmcp_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.74533
+            uniform double mjc:ctrlRange:min = -0.436332
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_pmcp_bF>
+        }
+
+        def MjcActuator "tn__right_ppip_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.8675
+            uniform double mjc:ctrlRange:min = -0.261799
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_PFingerTipAssembly_cd219176_nm0/tn__right_ppip_bF>
+        }
+
+        def MjcActuator "tn__right_rabd_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 0.471239
+            uniform double mjc:ctrlRange:min = -0.471239
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_rabd_bF>
+        }
+
+        def MjcActuator "tn__right_rmcp_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.74533
+            uniform double mjc:ctrlRange:min = -0.436332
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_rmcp_bF>
+        }
+
+        def MjcActuator "tn__right_rpip_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.8675
+            uniform double mjc:ctrlRange:min = -0.261799
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_MFingerTipAssembly_424a8e75_nm0/tn__right_rpip_bF>
+        }
+
+        def MjcActuator "tn__right_mabd_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 0.471239
+            uniform double mjc:ctrlRange:min = -0.471239
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_mabd_bF>
+        }
+
+        def MjcActuator "tn__right_mmcp_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.74533
+            uniform double mjc:ctrlRange:min = -0.436332
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_mmcp_bF>
+        }
+
+        def MjcActuator "tn__right_mpip_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.8675
+            uniform double mjc:ctrlRange:min = -0.261799
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_MFingerTipAssembly_34afb748_nm0/tn__right_mpip_bF>
+        }
+
+        def MjcActuator "tn__right_iabd_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 0.523599
+            uniform double mjc:ctrlRange:min = -0.436332
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_iabd_bF>
+        }
+
+        def MjcActuator "tn__right_imcp_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.74533
+            uniform double mjc:ctrlRange:min = -0.436332
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_imcp_bF>
+        }
+
+        def MjcActuator "tn__right_ipip_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.8675
+            uniform double mjc:ctrlRange:min = -0.261799
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_IFingerTipAssembly_ec49c16c_nm0/tn__right_ipip_bF>
+        }
+
+        def MjcActuator "tn__right_tcmc_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 0.575959
+            uniform double mjc:ctrlRange:min = -0.785398
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_tcmc_bF>
+        }
+
+        def MjcActuator "tn__right_tabd_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 0.959931
+            uniform double mjc:ctrlRange:min = -0.314159
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_tabd_bF>
+        }
+
+        def MjcActuator "tn__right_tmcp_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.74533
+            uniform double mjc:ctrlRange:min = -0.436332
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_tmcp_bF>
+        }
+
+        def MjcActuator "tn__right_tpip_actuator_dS"
+        {
+            uniform double[] mjc:biasPrm = [0, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform token mjc:ctrlLimited = "true"
+            uniform double mjc:ctrlRange:max = 1.8675
+            uniform double mjc:ctrlRange:min = -0.261799
+            uniform token mjc:forceLimited = "true"
+            uniform double mjc:forceRange:max = 1
+            uniform double mjc:forceRange:min = -1
+            uniform double[] mjc:gainPrm = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ/tn__right_tpip_bF>
+        }
+    }
+
+    over "Materials"
+    {
+    }
+
+    over "VisualMaterials"
+    {
+    }
+}
+

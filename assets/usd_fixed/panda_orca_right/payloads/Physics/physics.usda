@@ -1,0 +1,854 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "tn__pandanohand_mB"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpk__axi40/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_16u90x6w/usdex_panda_orca_right/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_16u90x6w/temp_panda_orca_right/panda_orca_right.usd
+
+
+Generated from Composed Stage of root layer /home/jykd/orcahand_isaaclab_project/assets/usd_fixed/panda_orca_right/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "tn__pandanohand_mB"
+{
+    over "Geometry" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+    )
+    {
+        bool newton:selfCollisionEnabled = 1
+
+        over "link0" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (-0.041018, -0.00014, 0.049974)
+            float3 physics:diagonalInertia = (0.00430465, 0.00387984, 0.00313051)
+            rel physics:filteredPairs = </tn__pandanohand_mB/Geometry/link0/link1>
+            float physics:mass = 0.629769
+            quatf physics:principalAxes = (0.0063047386, 0.75124484, 0.007417738, 0.6599518)
+
+            over "link1" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+            )
+            {
+                point3f physics:centerOfMass = (0.003875, 0.002081, -0.04762)
+                float3 physics:diagonalInertia = (0.707137, 0.703435, 0.00852456)
+                float physics:mass = 4.97068
+                quatf physics:principalAxes = (0.7115492, 0.006343772, -0.013112404, 0.70248526)
+
+                over "link2" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (-0.003141, -0.02872, 0.003495)
+                    float3 physics:diagonalInertia = (0.0310326, 0.0283001, 0.00273425)
+                    float physics:mass = 0.646926
+                    quatf physics:principalAxes = (-0.168175, 0.828366, -0.122878, 0.520027)
+
+                    over "link3" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                    )
+                    {
+                        point3f physics:centerOfMass = (0.027518, 0.039252, -0.066502)
+                        float3 physics:diagonalInertia = (0.0415014, 0.0414793, 0.00124635)
+                        float physics:mass = 3.2286
+                        quatf physics:principalAxes = (0.6627691, -0.0067833103, 0.25205302, 0.70509607)
+
+                        over "link4" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                        )
+                        {
+                            point3f physics:centerOfMass = (-0.05317, 0.104419, 0.027454)
+                            float3 physics:diagonalInertia = (0.0349596, 0.0281483, 0.0106201)
+                            float physics:mass = 3.5879
+                            quatf physics:principalAxes = (0.6505799, 0.52982193, -0.09620339, 0.53551793)
+
+                            over "link5" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                            )
+                            {
+                                point3f physics:centerOfMass = (-0.011953, 0.041065, -0.038437)
+                                float3 physics:diagonalInertia = (0.0367625, 0.0288531, 0.00803437)
+                                float physics:mass = 1.22595
+                                quatf physics:principalAxes = (0.98731333, -0.012195405, 0.071918726, -0.14103705)
+
+                                over "link6" (
+                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                )
+                                {
+                                    point3f physics:centerOfMass = (0.060149, -0.014117, -0.010517)
+                                    float3 physics:diagonalInertia = (0.00584276, 0.00431037, 0.00159787)
+                                    float physics:mass = 1.66656
+                                    quatf physics:principalAxes = (0.10107501, 0.5933201, 0.028722702, 0.7980791)
+
+                                    over "link7" (
+                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                    )
+                                    {
+                                        point3f physics:centerOfMass = (0.010517, -0.004252, 0.061597)
+                                        float3 physics:diagonalInertia = (0.0127345, 0.0101055, 0.00451803)
+                                        float physics:mass = 0.735522
+                                        quatf physics:principalAxes = (0.9929385, -0.07620406, 0.07335946, -0.053706676)
+
+                                        over "attachment" (
+                                            prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                        )
+                                        {
+                                            over "orca_mount" (
+                                                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                            )
+                                            {
+                                                over "right_tower" (
+                                                    prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                                )
+                                                {
+                                                    over "tn__right_ForeArmStructureModel_e18f2368_ir0" (
+                                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                    )
+                                                    {
+                                                        rel physics:filteredPairs = [
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_IFingerTipAssembly_ec49c16c_nm0>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_MFingerTipAssembly_34afb748_nm0>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_MFingerTipAssembly_424a8e75_nm0>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ>,
+                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_PFingerTipAssembly_cd219176_nm0>,
+                                                        ]
+
+                                                        over "tn__right_TopTowerModel_4a80d30e_mf0" (
+                                                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                        )
+                                                        {
+                                                            rel physics:filteredPairs = [
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_IFingerTipAssembly_ec49c16c_nm0>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_MFingerTipAssembly_34afb748_nm0>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_MFingerTipAssembly_424a8e75_nm0>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ>,
+                                                                </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_PFingerTipAssembly_cd219176_nm0>,
+                                                            ]
+
+                                                            over "tn__right_RCarpals_8d1f1041_XY0" (
+                                                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                            )
+                                                            {
+                                                                rel physics:filteredPairs = [
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_IFingerTipAssembly_ec49c16c_nm0>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_MFingerTipAssembly_34afb748_nm0>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_MFingerTipAssembly_424a8e75_nm0>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ>,
+                                                                    </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_PFingerTipAssembly_cd219176_nm0>,
+                                                                ]
+
+                                                                over "tn__right_TTPR_1c2b802d_dSA" (
+                                                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                )
+                                                                {
+                                                                    rel physics:filteredPairs = [
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9>,
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ>,
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ>,
+                                                                    ]
+
+                                                                    over "tn__right_RTAP_a9723101_dS9" (
+                                                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                    )
+                                                                    {
+                                                                        rel physics:filteredPairs = [
+                                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ>,
+                                                                            </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ>,
+                                                                        ]
+
+                                                                        over "tn__right_TPP_68395e98_uQ" (
+                                                                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel physics:filteredPairs = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ>
+
+                                                                            over "tn__right_TDP_b7429e50_uQ" (
+                                                                                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                                                            )
+                                                                            {
+                                                                                def PhysicsRevoluteJoint "right_t_pip" (
+                                                                                    prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                                )
+                                                                                {
+                                                                                    float drive:angular:physics:maxForce = 1
+                                                                                    uniform token physics:axis = "Y"
+                                                                                    custom rel physics:body0
+                                                                                    prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ>
+                                                                                    custom rel physics:body1
+                                                                                    prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ/tn__right_TDP_b7429e50_uQ>
+                                                                                    point3f physics:localPos0 = (0.001, 8.326673e-17, 0.032)
+                                                                                    point3f physics:localPos1 = (0, 0, 0)
+                                                                                    quatf physics:localRot0 = (5.2041704e-18, -1, 0, 0)
+                                                                                    quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                                    float physics:lowerLimit = -14.999978
+                                                                                    float physics:upperLimit = 106.99987
+                                                                                }
+                                                                            }
+
+                                                                            def PhysicsRevoluteJoint "right_t_mcp" (
+                                                                                prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            )
+                                                                            {
+                                                                                float drive:angular:physics:maxForce = 1
+                                                                                uniform token physics:axis = "Y"
+                                                                                custom rel physics:body0
+                                                                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9>
+                                                                                custom rel physics:body1
+                                                                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9/tn__right_TPP_68395e98_uQ>
+                                                                                point3f physics:localPos0 = (0, -2.7755576e-17, 0)
+                                                                                point3f physics:localPos1 = (0, 0, 0)
+                                                                                quatf physics:localRot0 = (-0.70710677, 2.220446e-16, -0.70710677, 2.7755576e-17)
+                                                                                quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                                float physics:lowerLimit = -24.999983
+                                                                                float physics:upperLimit = 100.000046
+                                                                            }
+                                                                        }
+
+                                                                        def PhysicsRevoluteJoint "right_t_abd" (
+                                                                            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        )
+                                                                        {
+                                                                            float drive:angular:physics:maxForce = 1
+                                                                            uniform token physics:axis = "X"
+                                                                            custom rel physics:body0
+                                                                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA>
+                                                                            custom rel physics:body1
+                                                                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA/tn__right_RTAP_a9723101_dS9>
+                                                                            point3f physics:localPos0 = (-0.008, 1.0408341e-17, 2.7755576e-17)
+                                                                            point3f physics:localPos1 = (0.028, 0, 0)
+                                                                            quatf physics:localRot0 = (0.5792281, -0.4055796, -0.40558013, 0.57922775)
+                                                                            quatf physics:localRot1 = (0.70710677, 0, -0.6644631, 0.2418446)
+                                                                            float physics:lowerLimit = -17.999985
+                                                                            float physics:upperLimit = 54.999996
+                                                                        }
+                                                                    }
+
+                                                                    def PhysicsRevoluteJoint "right_t_cmc" (
+                                                                        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                    )
+                                                                    {
+                                                                        float drive:angular:physics:maxForce = 1
+                                                                        uniform token physics:axis = "Z"
+                                                                        custom rel physics:body0
+                                                                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>
+                                                                        custom rel physics:body1
+                                                                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_TTPR_1c2b802d_dSA>
+                                                                        point3f physics:localPos0 = (-0.023398709, 0.0128742885, -0.018910455)
+                                                                        point3f physics:localPos1 = (0, 0, 0.00385)
+                                                                        quatf physics:localRot0 = (0.35951096, -0.65911895, 0.6565529, -0.072473094)
+                                                                        quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                        float physics:lowerLimit = -44.999992
+                                                                        float physics:upperLimit = 33.00002
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_IAPR_d95d02d1_dSA" (
+                                                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                )
+                                                                {
+                                                                    rel physics:filteredPairs = [
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ>,
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_IFingerTipAssembly_ec49c16c_nm0>,
+                                                                    ]
+
+                                                                    over "tn__right_IPP_bacbd481_uQ" (
+                                                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                    )
+                                                                    {
+                                                                        rel physics:filteredPairs = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_IFingerTipAssembly_ec49c16c_nm0>
+
+                                                                        over "tn__right_IFingerTipAssembly_ec49c16c_nm0" (
+                                                                            prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                                                        )
+                                                                        {
+                                                                            def PhysicsRevoluteJoint "right_i_pip" (
+                                                                                prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            )
+                                                                            {
+                                                                                float drive:angular:physics:maxForce = 1
+                                                                                uniform token physics:axis = "Y"
+                                                                                custom rel physics:body0
+                                                                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ>
+                                                                                custom rel physics:body1
+                                                                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ/tn__right_IFingerTipAssembly_ec49c16c_nm0>
+                                                                                point3f physics:localPos0 = (0.0015, 1.0408341e-17, 0.037)
+                                                                                point3f physics:localPos1 = (0, 0, 0)
+                                                                                quatf physics:localRot0 = (0, -1, 0, 0)
+                                                                                quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                                float physics:lowerLimit = -14.999978
+                                                                                float physics:upperLimit = 106.99987
+                                                                            }
+                                                                        }
+
+                                                                        def PhysicsRevoluteJoint "right_i_mcp" (
+                                                                            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        )
+                                                                        {
+                                                                            float drive:angular:physics:maxForce = 1
+                                                                            uniform token physics:axis = "Y"
+                                                                            custom rel physics:body0
+                                                                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA>
+                                                                            custom rel physics:body1
+                                                                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA/tn__right_IPP_bacbd481_uQ>
+                                                                            point3f physics:localPos0 = (-0.000400968, -3.469447e-18, 1.110223e-16)
+                                                                            point3f physics:localPos1 = (0, 0, 0)
+                                                                            quatf physics:localRot0 = (-1.2403273e-16, -0.7071068, -1.110223e-16, -0.7071067)
+                                                                            quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                            float physics:lowerLimit = -24.999983
+                                                                            float physics:upperLimit = 100.000046
+                                                                        }
+                                                                    }
+
+                                                                    def PhysicsRevoluteJoint "right_i_abd" (
+                                                                        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                    )
+                                                                    {
+                                                                        float drive:angular:physics:maxForce = 1
+                                                                        uniform token physics:axis = "Z"
+                                                                        custom rel physics:body0
+                                                                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>
+                                                                        custom rel physics:body1
+                                                                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_IAPR_d95d02d1_dSA>
+                                                                        point3f physics:localPos0 = (-0.022240987, -0.00032990036, 0.019906778)
+                                                                        point3f physics:localPos1 = (0.01875, 0, 0.001)
+                                                                        quatf physics:localRot0 = (0.51964706, 0.566724, 0.43173003, -0.47159302)
+                                                                        quatf physics:localRot1 = (1, 0, 0, 0)
+                                                                        float physics:lowerLimit = -24.999983
+                                                                        float physics:upperLimit = 30.000013
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_MAP_e04a96f2_uQ" (
+                                                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                )
+                                                                {
+                                                                    rel physics:filteredPairs = [
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ>,
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_MFingerTipAssembly_34afb748_nm0>,
+                                                                    ]
+
+                                                                    over "tn__right_MPP_08efa608_uQ" (
+                                                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                    )
+                                                                    {
+                                                                        rel physics:filteredPairs = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_MFingerTipAssembly_34afb748_nm0>
+
+                                                                        over "tn__right_MFingerTipAssembly_34afb748_nm0" (
+                                                                            prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                                                        )
+                                                                        {
+                                                                            def PhysicsRevoluteJoint "right_m_pip" (
+                                                                                prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            )
+                                                                            {
+                                                                                float drive:angular:physics:maxForce = 1
+                                                                                uniform token physics:axis = "Y"
+                                                                                custom rel physics:body0
+                                                                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ>
+                                                                                custom rel physics:body1
+                                                                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ/tn__right_MFingerTipAssembly_34afb748_nm0>
+                                                                                point3f physics:localPos0 = (0.002, 0, 0.04)
+                                                                                point3f physics:localPos1 = (0, 0, 0)
+                                                                                quatf physics:localRot0 = (0, -1, 0, 0)
+                                                                                quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                                float physics:lowerLimit = -14.999978
+                                                                                float physics:upperLimit = 106.99987
+                                                                            }
+                                                                        }
+
+                                                                        def PhysicsRevoluteJoint "right_m_mcp" (
+                                                                            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        )
+                                                                        {
+                                                                            float drive:angular:physics:maxForce = 1
+                                                                            uniform token physics:axis = "Y"
+                                                                            custom rel physics:body0
+                                                                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ>
+                                                                            custom rel physics:body1
+                                                                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ/tn__right_MPP_08efa608_uQ>
+                                                                            point3f physics:localPos0 = (-0.000616968, -2.0816682e-17, 0)
+                                                                            point3f physics:localPos1 = (0, 0, 0)
+                                                                            quatf physics:localRot0 = (-1.8376453e-17, -0.7071068, 0, -0.7071067)
+                                                                            quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                            float physics:lowerLimit = -24.999983
+                                                                            float physics:upperLimit = 100.000046
+                                                                        }
+                                                                    }
+
+                                                                    def PhysicsRevoluteJoint "right_m_abd" (
+                                                                        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                    )
+                                                                    {
+                                                                        float drive:angular:physics:maxForce = 1
+                                                                        uniform token physics:axis = "Z"
+                                                                        custom rel physics:body0
+                                                                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>
+                                                                        custom rel physics:body1
+                                                                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_e04a96f2_uQ>
+                                                                        point3f physics:localPos0 = (-0.0007063333, -0.0021463311, 0.029001866)
+                                                                        point3f physics:localPos1 = (0.01925, 0, 0.001)
+                                                                        quatf physics:localRot0 = (0.5006541, 0.50065404, 0.49934506, -0.49934506)
+                                                                        quatf physics:localRot1 = (1, 0, 0, 0)
+                                                                        float physics:lowerLimit = -27.000006
+                                                                        float physics:upperLimit = 27.000006
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_MAP_6ec59111_uQ" (
+                                                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                )
+                                                                {
+                                                                    rel physics:filteredPairs = [
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ>,
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_MFingerTipAssembly_424a8e75_nm0>,
+                                                                    ]
+
+                                                                    over "tn__right_MPP_8660a1eb_uQ" (
+                                                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                    )
+                                                                    {
+                                                                        rel physics:filteredPairs = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_MFingerTipAssembly_424a8e75_nm0>
+
+                                                                        over "tn__right_MFingerTipAssembly_424a8e75_nm0" (
+                                                                            prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                                                        )
+                                                                        {
+                                                                            def PhysicsRevoluteJoint "right_r_pip" (
+                                                                                prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            )
+                                                                            {
+                                                                                float drive:angular:physics:maxForce = 1
+                                                                                uniform token physics:axis = "Y"
+                                                                                custom rel physics:body0
+                                                                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ>
+                                                                                custom rel physics:body1
+                                                                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ/tn__right_MFingerTipAssembly_424a8e75_nm0>
+                                                                                point3f physics:localPos0 = (0.002, 2.7755576e-17, 0.04)
+                                                                                point3f physics:localPos1 = (0, 0, 0)
+                                                                                quatf physics:localRot0 = (0, -1, 0, 0)
+                                                                                quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                                float physics:lowerLimit = -14.999978
+                                                                                float physics:upperLimit = 106.99987
+                                                                            }
+                                                                        }
+
+                                                                        def PhysicsRevoluteJoint "right_r_mcp" (
+                                                                            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        )
+                                                                        {
+                                                                            float drive:angular:physics:maxForce = 1
+                                                                            uniform token physics:axis = "Y"
+                                                                            custom rel physics:body0
+                                                                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ>
+                                                                            custom rel physics:body1
+                                                                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ/tn__right_MPP_8660a1eb_uQ>
+                                                                            point3f physics:localPos0 = (-0.000616968, 2.7755576e-17, -1.110223e-16)
+                                                                            point3f physics:localPos1 = (0, 0, 0)
+                                                                            quatf physics:localRot0 = (-2.94903e-17, -0.7071068, -5.551115e-17, -0.7071067)
+                                                                            quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                            float physics:lowerLimit = -24.999983
+                                                                            float physics:upperLimit = 100.000046
+                                                                        }
+                                                                    }
+
+                                                                    def PhysicsRevoluteJoint "right_r_abd" (
+                                                                        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                    )
+                                                                    {
+                                                                        float drive:angular:physics:maxForce = 1
+                                                                        uniform token physics:axis = "Z"
+                                                                        custom rel physics:body0
+                                                                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>
+                                                                        custom rel physics:body1
+                                                                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_MAP_6ec59111_uQ>
+                                                                        point3f physics:localPos0 = (0.020307722, -0.0013412813, 0.02180476)
+                                                                        point3f physics:localPos1 = (0.01925, 0, 0.001)
+                                                                        quatf physics:localRot0 = (0.4851713, 0.43849227, 0.55472934, -0.5144013)
+                                                                        quatf physics:localRot1 = (1, 0, 0, 0)
+                                                                        float physics:lowerLimit = -27.000006
+                                                                        float physics:upperLimit = 27.000006
+                                                                    }
+                                                                }
+
+                                                                over "tn__right_PAP_f5e42b61_uQ" (
+                                                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                )
+                                                                {
+                                                                    rel physics:filteredPairs = [
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ>,
+                                                                        </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_PFingerTipAssembly_cd219176_nm0>,
+                                                                    ]
+
+                                                                    over "tn__right_PPP_1d411b9b_uQ" (
+                                                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsFilteredPairsAPI"]
+                                                                    )
+                                                                    {
+                                                                        rel physics:filteredPairs = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_PFingerTipAssembly_cd219176_nm0>
+
+                                                                        over "tn__right_PFingerTipAssembly_cd219176_nm0" (
+                                                                            prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                                                                        )
+                                                                        {
+                                                                            def PhysicsRevoluteJoint "right_p_pip" (
+                                                                                prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                            )
+                                                                            {
+                                                                                float drive:angular:physics:maxForce = 1
+                                                                                uniform token physics:axis = "Y"
+                                                                                custom rel physics:body0
+                                                                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ>
+                                                                                custom rel physics:body1
+                                                                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ/tn__right_PFingerTipAssembly_cd219176_nm0>
+                                                                                point3f physics:localPos0 = (0.001, 5.551115e-17, 0.031)
+                                                                                point3f physics:localPos1 = (0, 0, 0)
+                                                                                quatf physics:localRot0 = (0, -1, 0, 0)
+                                                                                quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                                float physics:lowerLimit = -14.999978
+                                                                                float physics:upperLimit = 106.99987
+                                                                            }
+                                                                        }
+
+                                                                        def PhysicsRevoluteJoint "right_p_mcp" (
+                                                                            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                        )
+                                                                        {
+                                                                            float drive:angular:physics:maxForce = 1
+                                                                            uniform token physics:axis = "Y"
+                                                                            custom rel physics:body0
+                                                                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ>
+                                                                            custom rel physics:body1
+                                                                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ/tn__right_PPP_1d411b9b_uQ>
+                                                                            point3f physics:localPos0 = (0, 0, 1.110223e-16)
+                                                                            point3f physics:localPos1 = (0, 0, 0)
+                                                                            quatf physics:localRot0 = (-1.5612511e-17, -0.7071068, -5.551115e-17, -0.7071067)
+                                                                            quatf physics:localRot1 = (0, -1, 0, 0)
+                                                                            float physics:lowerLimit = -24.999983
+                                                                            float physics:upperLimit = 100.000046
+                                                                        }
+                                                                    }
+
+                                                                    def PhysicsRevoluteJoint "right_p_abd" (
+                                                                        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                    )
+                                                                    {
+                                                                        float drive:angular:physics:maxForce = 1
+                                                                        uniform token physics:axis = "Z"
+                                                                        custom rel physics:body0
+                                                                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>
+                                                                        custom rel physics:body1
+                                                                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0/tn__right_PAP_f5e42b61_uQ>
+                                                                        point3f physics:localPos0 = (0.04064173, 0.0025662398, 0.012554226)
+                                                                        point3f physics:localPos1 = (0.01775, 0, 0.001)
+                                                                        quatf physics:localRot0 = (0.45731804, 0.340199, 0.613869, -0.546159)
+                                                                        quatf physics:localRot1 = (1, 0, 0, 0)
+                                                                        float physics:lowerLimit = -30.000013
+                                                                        float physics:upperLimit = 30.000013
+                                                                    }
+                                                                }
+
+                                                                def PhysicsRevoluteJoint "right_wrist" (
+                                                                    prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                                                )
+                                                                {
+                                                                    float drive:angular:physics:maxForce = 1
+                                                                    uniform token physics:axis = "X"
+                                                                    custom rel physics:body0
+                                                                    prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0>
+                                                                    custom rel physics:body1
+                                                                    prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0/tn__right_RCarpals_8d1f1041_XY0>
+                                                                    point3f physics:localPos0 = (6.717943e-10, 2.5220237e-10, 0.04)
+                                                                    point3f physics:localPos1 = (0.005, 0.00187708, -0.0495)
+                                                                    quatf physics:localRot0 = (2.7755576e-17, -0.7071067, -0.7071068, 5.551115e-17)
+                                                                    quatf physics:localRot1 = (0, 0, -1, 0)
+                                                                    float physics:lowerLimit = -64.99977
+                                                                    float physics:upperLimit = 34.999985
+                                                                }
+                                                            }
+
+                                                            def PhysicsFixedJoint "PhysicsFixedJoint"
+                                                            {
+                                                                custom rel physics:body0
+                                                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0>
+                                                                custom rel physics:body1
+                                                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0/tn__right_TopTowerModel_4a80d30e_mf0>
+                                                                point3f physics:localPos0 = (-0.01, 0.0523, 0)
+                                                                point3f physics:localPos1 = (0, 0, 0)
+                                                                quatf physics:localRot0 = (0.5, -0.5, 0.5, 0.5)
+                                                                quatf physics:localRot1 = (1, 0, 0, 0)
+                                                            }
+                                                        }
+
+                                                        def PhysicsFixedJoint "PhysicsFixedJoint"
+                                                        {
+                                                            custom rel physics:body0
+                                                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower>
+                                                            custom rel physics:body1
+                                                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower/tn__right_ForeArmStructureModel_e18f2368_ir0>
+                                                            point3f physics:localPos0 = (-6.938894e-18, -6.938894e-18, 0)
+                                                            point3f physics:localPos1 = (0, 0, 0)
+                                                            quatf physics:localRot0 = (1, 0, 0, 0)
+                                                            quatf physics:localRot1 = (1, 0, 0, 0)
+                                                        }
+                                                    }
+
+                                                    def PhysicsFixedJoint "PhysicsFixedJoint"
+                                                    {
+                                                        custom rel physics:body0
+                                                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount>
+                                                        custom rel physics:body1
+                                                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount/right_tower>
+                                                        point3f physics:localPos0 = (-6.938894e-18, -6.938894e-18, 0)
+                                                        point3f physics:localPos1 = (0, 0, 0)
+                                                        quatf physics:localRot0 = (1, 0, 0, 0)
+                                                        quatf physics:localRot1 = (1, 0, 0, 0)
+                                                    }
+                                                }
+
+                                                def PhysicsFixedJoint "PhysicsFixedJoint"
+                                                {
+                                                    custom rel physics:body0
+                                                    prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment>
+                                                    custom rel physics:body1
+                                                    prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment/orca_mount>
+                                                    point3f physics:localPos0 = (0, 0, 0)
+                                                    point3f physics:localPos1 = (0, 0, 0)
+                                                    quatf physics:localRot0 = (1.11022296e-16, -1.306962e-16, 2.7045603e-17, 1)
+                                                    quatf physics:localRot1 = (1, 0, 0, 0)
+                                                }
+                                            }
+
+                                            def PhysicsFixedJoint "PhysicsFixedJoint"
+                                            {
+                                                custom rel physics:body0
+                                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7>
+                                                custom rel physics:body1
+                                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7/attachment>
+                                                point3f physics:localPos0 = (0, 0, 0.107)
+                                                point3f physics:localPos1 = (0, 0, 0)
+                                                quatf physics:localRot0 = (-0.38268292, 1.2945162e-16, -4.6000348e-17, -0.92387974)
+                                                quatf physics:localRot1 = (1, 0, 0, 0)
+                                            }
+                                        }
+
+                                        def PhysicsRevoluteJoint "joint7" (
+                                            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                        )
+                                        {
+                                            float drive:angular:physics:damping = 200
+                                            float drive:angular:physics:maxForce = 12
+                                            float drive:angular:physics:stiffness = 2000
+                                            uniform token physics:axis = "Z"
+                                            custom rel physics:body0
+                                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6>
+                                            custom rel physics:body1
+                                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6/link7>
+                                            point3f physics:localPos0 = (0.088, 0, 0)
+                                            point3f physics:localPos1 = (0, 0, 0)
+                                            quatf physics:localRot0 = (0.7071068, 0.7071067, 0, 0)
+                                            quatf physics:localRot1 = (1, 0, 0, 0)
+                                            float physics:lowerLimit = -166.00307
+                                            float physics:upperLimit = 166.00307
+                                        }
+                                    }
+
+                                    def PhysicsRevoluteJoint "joint6" (
+                                        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                    )
+                                    {
+                                        float drive:angular:physics:damping = 200
+                                        float drive:angular:physics:maxForce = 12
+                                        float drive:angular:physics:stiffness = 2000
+                                        uniform token physics:axis = "Z"
+                                        custom rel physics:body0
+                                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5>
+                                        custom rel physics:body1
+                                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5/link6>
+                                        point3f physics:localPos0 = (0, 0, 0)
+                                        point3f physics:localPos1 = (0, 0, 0)
+                                        quatf physics:localRot0 = (0.7071068, 0.7071067, 0, 0)
+                                        quatf physics:localRot1 = (1, 0, 0, 0)
+                                        float physics:lowerLimit = -1.0026761
+                                        float physics:upperLimit = 215.00241
+                                    }
+                                }
+
+                                def PhysicsRevoluteJoint "joint5" (
+                                    prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                )
+                                {
+                                    float drive:angular:physics:damping = 200
+                                    float drive:angular:physics:maxForce = 12
+                                    float drive:angular:physics:stiffness = 2000
+                                    uniform token physics:axis = "Z"
+                                    custom rel physics:body0
+                                    prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4>
+                                    custom rel physics:body1
+                                    prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4/link5>
+                                    point3f physics:localPos0 = (-0.0825, 0.384, 2.646978e-23)
+                                    point3f physics:localPos1 = (0, 0, 0)
+                                    quatf physics:localRot0 = (0.7071068, -0.7071067, 0, 0)
+                                    quatf physics:localRot1 = (1, 0, 0, 0)
+                                    float physics:lowerLimit = -166.00307
+                                    float physics:upperLimit = 166.00307
+                                }
+                            }
+
+                            def PhysicsRevoluteJoint "joint4" (
+                                prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                            )
+                            {
+                                float drive:angular:physics:damping = 350
+                                float drive:angular:physics:maxForce = 87
+                                float drive:angular:physics:stiffness = 3500
+                                uniform token physics:axis = "Z"
+                                custom rel physics:body0
+                                prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3>
+                                custom rel physics:body1
+                                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3/link4>
+                                point3f physics:localPos0 = (0.0825, 0, 0)
+                                point3f physics:localPos1 = (0, 0, 0)
+                                quatf physics:localRot0 = (0.7071068, 0.7071067, 0, 0)
+                                quatf physics:localRot1 = (1, 0, 0, 0)
+                                float physics:lowerLimit = -176.00117
+                                float physics:upperLimit = -3.9992454
+                            }
+                        }
+
+                        def PhysicsRevoluteJoint "joint3" (
+                            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                        )
+                        {
+                            float drive:angular:physics:damping = 350
+                            float drive:angular:physics:maxForce = 87
+                            float drive:angular:physics:stiffness = 3500
+                            uniform token physics:axis = "Z"
+                            custom rel physics:body0
+                            prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1/link2>
+                            custom rel physics:body1
+                            prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2/link3>
+                            point3f physics:localPos0 = (0, -0.316, -6.617445e-24)
+                            point3f physics:localPos1 = (0, 0, 0)
+                            quatf physics:localRot0 = (0.7071068, 0.7071067, 0, 0)
+                            quatf physics:localRot1 = (1, 0, 0, 0)
+                            float physics:lowerLimit = -166.00307
+                            float physics:upperLimit = 166.00307
+                        }
+                    }
+
+                    def PhysicsRevoluteJoint "joint2" (
+                        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                    )
+                    {
+                        float drive:angular:physics:damping = 450
+                        float drive:angular:physics:maxForce = 87
+                        float drive:angular:physics:stiffness = 4500
+                        uniform token physics:axis = "Z"
+                        custom rel physics:body0
+                        prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0/link1>
+                        custom rel physics:body1
+                        prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1/link2>
+                        point3f physics:localPos0 = (0, 0, 0)
+                        point3f physics:localPos1 = (0, 0, 0)
+                        quatf physics:localRot0 = (0.7071068, -0.7071067, 0, 0)
+                        quatf physics:localRot1 = (1, 0, 0, 0)
+                        float physics:lowerLimit = -101.001
+                        float physics:upperLimit = 101.001
+                    }
+                }
+
+                def PhysicsRevoluteJoint "joint1" (
+                    prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                )
+                {
+                    float drive:angular:physics:damping = 450
+                    float drive:angular:physics:maxForce = 87
+                    float drive:angular:physics:stiffness = 4500
+                    uniform token physics:axis = "Z"
+                    custom rel physics:body0
+                    prepend rel physics:body0 = </tn__pandanohand_mB/Geometry/link0>
+                    custom rel physics:body1
+                    prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0/link1>
+                    point3f physics:localPos0 = (0, 0, 0.333)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (1, 0, 0, 0)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                    float physics:lowerLimit = -166.00307
+                    float physics:upperLimit = 166.00307
+                }
+            }
+
+            def PhysicsFixedJoint "PhysicsFixedJoint"
+            {
+                custom rel physics:body0
+                prepend rel physics:body0 = </tn__pandanohand_mB>
+                custom rel physics:body1
+                prepend rel physics:body1 = </tn__pandanohand_mB/Geometry/link0>
+                point3f physics:localPos0 = (0, 0, 0)
+                point3f physics:localPos1 = (0, 0, 0)
+                quatf physics:localRot0 = (1, 0, 0, 0)
+                quatf physics:localRot1 = (1, 0, 0, 0)
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "PhysicsMaterial" (
+            prepend apiSchemas = ["PhysicsMaterialAPI", "NewtonMaterialAPI"]
+        )
+        {
+            float newton:rollingFriction = 0.001
+            float newton:torsionalFriction = 0.005
+            float physics:dynamicFriction = 1
+        }
+    }
+}
+

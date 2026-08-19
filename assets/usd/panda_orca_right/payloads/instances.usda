@@ -1,0 +1,3516 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    doc = """Generated from Composed Stage of root layer /tmp/tmpjdlsu80n/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_9m8qjqse/usdex_panda_orca_right/panda nohand.usdc
+
+
+Generated from Composed Stage of root layer /tmp/mjcf_import_panda_orca_right_9m8qjqse/temp_panda_orca_right/panda_orca_right.usd
+
+
+Generated from Composed Stage of root layer /home/jykd/orcahand_isaaclab_project/assets/usd/panda_orca_right/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Scope "Instances"
+{
+    def Xform "link0_0" (
+        prepend references = @./geometries.usd@</Geometries/link0_0>
+    )
+    {
+        over "link0_0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_0/VisualMaterials/off_white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "off_white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/off_white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_1" (
+        prepend references = @./geometries.usd@</Geometries/link0_1>
+    )
+    {
+        over "link0_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_1/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_2" (
+        prepend references = @./geometries.usd@</Geometries/link0_2>
+    )
+    {
+        over "link0_2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_2/VisualMaterials/off_white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "off_white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/off_white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_3" (
+        prepend references = @./geometries.usd@</Geometries/link0_3>
+    )
+    {
+        over "link0_3" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_3/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_4" (
+        prepend references = @./geometries.usd@</Geometries/link0_4>
+    )
+    {
+        over "link0_4" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_4/VisualMaterials/off_white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "off_white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/off_white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_5" (
+        prepend references = @./geometries.usd@</Geometries/link0_5>
+    )
+    {
+        over "link0_5" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_5/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_7" (
+        prepend references = @./geometries.usd@</Geometries/link0_7>
+    )
+    {
+        over "link0_7" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_7/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_8" (
+        prepend references = @./geometries.usd@</Geometries/link0_8>
+    )
+    {
+        over "link0_8" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_8/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_9" (
+        prepend references = @./geometries.usd@</Geometries/link0_9>
+    )
+    {
+        over "link0_9" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_9/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_10" (
+        prepend references = @./geometries.usd@</Geometries/link0_10>
+    )
+    {
+        over "link0_10" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_10/VisualMaterials/off_white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "off_white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/off_white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_11" (
+        prepend references = @./geometries.usd@</Geometries/link0_11>
+    )
+    {
+        over "link0_11" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link0_11/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link0_c" (
+        prepend references = @./geometries.usd@</Geometries/link0_c>
+    )
+    {
+        over "link0_c" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link1" (
+        prepend references = @./geometries.usd@</Geometries/link1>
+    )
+    {
+        over "link1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link1/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link1_c" (
+        prepend references = @./geometries.usd@</Geometries/link1_c>
+    )
+    {
+        over "link1_c" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link2" (
+        prepend references = @./geometries.usd@</Geometries/link2>
+    )
+    {
+        over "link2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link2/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link2_c" (
+        prepend references = @./geometries.usd@</Geometries/link2_c>
+    )
+    {
+        over "link2_c" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link3_0" (
+        prepend references = @./geometries.usd@</Geometries/link3_0>
+    )
+    {
+        over "link3_0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link3_0/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link3_1" (
+        prepend references = @./geometries.usd@</Geometries/link3_1>
+    )
+    {
+        over "link3_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link3_1/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link3_2" (
+        prepend references = @./geometries.usd@</Geometries/link3_2>
+    )
+    {
+        over "link3_2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link3_2/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link3_3" (
+        prepend references = @./geometries.usd@</Geometries/link3_3>
+    )
+    {
+        over "link3_3" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link3_3/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link3_c" (
+        prepend references = @./geometries.usd@</Geometries/link3_c>
+    )
+    {
+        over "link3_c" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link4_0" (
+        prepend references = @./geometries.usd@</Geometries/link4_0>
+    )
+    {
+        over "link4_0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link4_0/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link4_1" (
+        prepend references = @./geometries.usd@</Geometries/link4_1>
+    )
+    {
+        over "link4_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link4_1/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link4_2" (
+        prepend references = @./geometries.usd@</Geometries/link4_2>
+    )
+    {
+        over "link4_2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link4_2/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link4_3" (
+        prepend references = @./geometries.usd@</Geometries/link4_3>
+    )
+    {
+        over "link4_3" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link4_3/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link4_c" (
+        prepend references = @./geometries.usd@</Geometries/link4_c>
+    )
+    {
+        over "link4_c" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link5_0" (
+        prepend references = @./geometries.usd@</Geometries/link5_0>
+    )
+    {
+        over "link5_0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link5_0/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link5_1" (
+        prepend references = @./geometries.usd@</Geometries/link5_1>
+    )
+    {
+        over "link5_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link5_1/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link5_2" (
+        prepend references = @./geometries.usd@</Geometries/link5_2>
+    )
+    {
+        over "link5_2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link5_2/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link5_c0" (
+        prepend references = @./geometries.usd@</Geometries/link5_c0>
+    )
+    {
+        over "link5_c0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link5_c1" (
+        prepend references = @./geometries.usd@</Geometries/link5_c1>
+    )
+    {
+        over "link5_c1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link5_c2" (
+        prepend references = @./geometries.usd@</Geometries/link5_c2>
+    )
+    {
+        over "link5_c2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link6_0" (
+        prepend references = @./geometries.usd@</Geometries/link6_0>
+    )
+    {
+        over "link6_0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_0/VisualMaterials/off_white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "off_white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/off_white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_1" (
+        prepend references = @./geometries.usd@</Geometries/link6_1>
+    )
+    {
+        over "link6_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_1/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_2" (
+        prepend references = @./geometries.usd@</Geometries/link6_2>
+    )
+    {
+        over "link6_2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_2/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_3" (
+        prepend references = @./geometries.usd@</Geometries/link6_3>
+    )
+    {
+        over "link6_3" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_3/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_4" (
+        prepend references = @./geometries.usd@</Geometries/link6_4>
+    )
+    {
+        over "link6_4" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_4/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_5" (
+        prepend references = @./geometries.usd@</Geometries/link6_5>
+    )
+    {
+        over "link6_5" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_5/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_6" (
+        prepend references = @./geometries.usd@</Geometries/link6_6>
+    )
+    {
+        over "link6_6" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_6/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_7" (
+        prepend references = @./geometries.usd@</Geometries/link6_7>
+    )
+    {
+        over "link6_7" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_7/VisualMaterials/light_blue>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "light_blue" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/light_blue>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_8" (
+        prepend references = @./geometries.usd@</Geometries/link6_8>
+    )
+    {
+        over "link6_8" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_8/VisualMaterials/light_blue>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "light_blue" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/light_blue>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_9" (
+        prepend references = @./geometries.usd@</Geometries/link6_9>
+    )
+    {
+        over "link6_9" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_9/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_10" (
+        prepend references = @./geometries.usd@</Geometries/link6_10>
+    )
+    {
+        over "link6_10" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_10/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_11" (
+        prepend references = @./geometries.usd@</Geometries/link6_11>
+    )
+    {
+        over "link6_11" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_11/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_12" (
+        prepend references = @./geometries.usd@</Geometries/link6_12>
+    )
+    {
+        over "link6_12" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_12/VisualMaterials/green>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "green" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/green>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_13" (
+        prepend references = @./geometries.usd@</Geometries/link6_13>
+    )
+    {
+        over "link6_13" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_13/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_14" (
+        prepend references = @./geometries.usd@</Geometries/link6_14>
+    )
+    {
+        over "link6_14" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_14/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_15" (
+        prepend references = @./geometries.usd@</Geometries/link6_15>
+    )
+    {
+        over "link6_15" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_15/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_16" (
+        prepend references = @./geometries.usd@</Geometries/link6_16>
+    )
+    {
+        over "link6_16" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link6_16/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link6_c" (
+        prepend references = @./geometries.usd@</Geometries/link6_c>
+    )
+    {
+        over "link6_c" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link7_0" (
+        prepend references = @./geometries.usd@</Geometries/link7_0>
+    )
+    {
+        over "link7_0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_0/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_1" (
+        prepend references = @./geometries.usd@</Geometries/link7_1>
+    )
+    {
+        over "link7_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_1/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_2" (
+        prepend references = @./geometries.usd@</Geometries/link7_2>
+    )
+    {
+        over "link7_2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_2/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_3" (
+        prepend references = @./geometries.usd@</Geometries/link7_3>
+    )
+    {
+        over "link7_3" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_3/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_4" (
+        prepend references = @./geometries.usd@</Geometries/link7_4>
+    )
+    {
+        over "link7_4" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_4/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_5" (
+        prepend references = @./geometries.usd@</Geometries/link7_5>
+    )
+    {
+        over "link7_5" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_5/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_6" (
+        prepend references = @./geometries.usd@</Geometries/link7_6>
+    )
+    {
+        over "link7_6" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_6/VisualMaterials/dark_grey>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "dark_grey" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/dark_grey>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_7" (
+        prepend references = @./geometries.usd@</Geometries/link7_7>
+    )
+    {
+        over "link7_7" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/link7_7/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 2
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link7_c" (
+        prepend references = @./geometries.usd@</Geometries/link7_c>
+    )
+    {
+        over "link7_c" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            int mjc:group = 3
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "tn__right_ForeArmStructureModel_Logo_ol0" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_ForeArmStructureModel_Logo_ol0>
+    )
+    {
+        over "tn__right_ForeArmStructureModel_Logo_ol0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_ForeArmStructureModel_Logo_ol0/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_ForeArmStructureModel_ge0" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_ForeArmStructureModel_ge0>
+    )
+    {
+        over "tn__right_ForeArmStructureModel_ge0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_ForeArmStructureModel_ge0/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_TopTowerModel_kS" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_TopTowerModel_kS>
+    )
+    {
+        over "tn__right_TopTowerModel_kS" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_TopTowerModel_kS/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_RCarpals_VL" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_RCarpals_VL>
+    )
+    {
+        over "tn__right_RCarpals_VL" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_RCarpals_VL/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_TTPR_bFA" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_TTPR_bFA>
+    )
+    {
+        over "tn__right_TTPR_bFA" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_TTPR_bFA/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_RTAP_bF9" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_RTAP_bF9>
+    )
+    {
+        over "tn__right_RTAP_bF9" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_RTAP_bF9/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_TPP_Skin_VL" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_TPP_Skin_VL>
+    )
+    {
+        over "tn__right_TPP_Skin_VL" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_TPP_Skin_VL/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_TPP_PP_YI" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_TPP_PP_YI>
+    )
+    {
+        over "tn__right_TPP_PP_YI" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_TPP_PP_YI/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_TDP_Skin_VL" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_TDP_Skin_VL>
+    )
+    {
+        over "tn__right_TDP_Skin_VL" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_TDP_Skin_VL/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_TDP_TDP_mJC" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_TDP_TDP_mJC>
+    )
+    {
+        over "tn__right_TDP_TDP_mJC" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_TDP_TDP_mJC/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_IAPR_bFA" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_IAPR_bFA>
+    )
+    {
+        over "tn__right_IAPR_bFA" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_IAPR_bFA/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_IPP_Skin_VL" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_IPP_Skin_VL>
+    )
+    {
+        over "tn__right_IPP_Skin_VL" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_IPP_Skin_VL/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_IPP_PP_YI" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_IPP_PP_YI>
+    )
+    {
+        over "tn__right_IPP_PP_YI" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_IPP_PP_YI/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_IIP_IP_YI" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_IIP_IP_YI>
+    )
+    {
+        over "tn__right_IIP_IP_YI" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_IIP_IP_YI/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_IFingerTipAssembly_IDPSkin_Zl0RU" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_IFingerTipAssembly_IDPSkin_Zl0RU>
+    )
+    {
+        over "tn__right_IFingerTipAssembly_IDPSkin_Zl0RU" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_IFingerTipAssembly_IDPSkin_Zl0RU/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_MAP_sD" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_MAP_sD>
+    )
+    {
+        over "tn__right_MAP_sD" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_MAP_sD/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_MPP_Skin_VL" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_MPP_Skin_VL>
+    )
+    {
+        over "tn__right_MPP_Skin_VL" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_MPP_Skin_VL/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_MPP_PP_YI" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_MPP_PP_YI>
+    )
+    {
+        over "tn__right_MPP_PP_YI" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_MPP_PP_YI/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_MIP_IP_YI" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_MIP_IP_YI>
+    )
+    {
+        over "tn__right_MIP_IP_YI" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_MIP_IP_YI/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_PAP_sD" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_PAP_sD>
+    )
+    {
+        over "tn__right_PAP_sD" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_PAP_sD/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_PPP_Skin_VL" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_PPP_Skin_VL>
+    )
+    {
+        over "tn__right_PPP_Skin_VL" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_PPP_Skin_VL/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_PPP_PP_YI" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_PPP_PP_YI>
+    )
+    {
+        over "tn__right_PPP_PP_YI" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_PPP_PP_YI/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_PIP_IP_YI" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_PIP_IP_YI>
+    )
+    {
+        over "tn__right_PIP_IP_YI" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_PIP_IP_YI/VisualMaterials/black>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "black" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/black>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__right_PFingerTipAssembly_PDPSkin_Zl0RU" (
+        prepend references = @./geometries.usd@</Geometries/tn__right_PFingerTipAssembly_PDPSkin_Zl0RU>
+    )
+    {
+        over "tn__right_PFingerTipAssembly_PDPSkin_Zl0RU" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "MjcCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/tn__right_PFingerTipAssembly_PDPSkin_Zl0RU/VisualMaterials/white>
+            custom rel material:binding:physics
+            prepend rel material:binding:physics = </tn__pandanohand_mB/Physics/PhysicsMaterial>
+            double mjc:margin = 0.0005
+            float newton:contactGap = 0 (
+                limits = {
+                    dictionary hard = {
+                        double minimum = 0
+                    }
+                }
+            )
+            float newton:contactMargin = 0.0005 (
+                limits = {
+                    dictionary soft = {
+                        double minimum = 0
+                    }
+                }
+            )
+            token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            float physics:density = 1000
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "white" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/white>
+            )
+            {
+            }
+        }
+    }
+}
+
