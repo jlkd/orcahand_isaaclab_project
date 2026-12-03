@@ -1,4 +1,7 @@
-# ORCA Hand MuJoCo-to-Isaac Lab Sim2Sim
+﻿# ORCA Hand MuJoCo-to-Isaac Lab Sim2Sim
+
+> **来源与范围**：Isaac Lab 侧任务与迁移脚本由本人完成；ORCA 手模型与资产来自 orcahand_description 上游项目（遵循其许可）。结果为仿真结果，未做实机验证。
+
 
 This project transfers the trained Panda-mounted right ORCA Hand cylinder
 grasp from MuJoCo to Isaac Lab/PhysX. It is separate from both `~/IsaacLab`
